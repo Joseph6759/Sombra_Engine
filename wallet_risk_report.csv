@@ -1,0 +1,9 @@
+Wallet_Address,Risk_Score,Exposure_Type
+1MuleWallet3,100,Flagged: Ransomware
+1MuleWallet5,100,Flagged: Darknet_Market
+1NormalAddr2345,100,Flagged: Scam
+1NormalAddr1234,100,Flagged: Mixer
+1MuleWallet4,75,Indirect Exposure (1-Hop)
+1MuleWallet2,75,Indirect Exposure (1-Hop)
+1NormalAddr1205,75,Indirect Exposure (1-Hop)
+1NormalAddr4171,75,Indirect Exposure (1-Hop)

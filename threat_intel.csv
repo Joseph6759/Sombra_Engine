@@ -1,0 +1,5 @@
+Address,Category,Risk_Level
+1MuleWallet3,Ransomware,High
+1MuleWallet5,Darknet_Market,Critical
+1NormalAddr1234,Mixer,High
+1NormalAddr2345,Scam,Medium
